@@ -1,0 +1,6 @@
+{
+  "name": "Cratekit",
+  "description": "Discover desktop applications, organize custom setup kits, and generate clean WinGet, Homebrew, and Flatpak installation scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

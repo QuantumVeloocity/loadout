@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link rel="icon" type="image/svg+xml" href="/loadout-logo.svg" />
+    <link rel="shortcut icon" type="image/svg+xml" href="/loadout-logo.svg" />
+    <link rel="apple-touch-icon" href="/loadout-logo.svg" />
+    <title>Loadout – pick apps, get one install script</title>
+    <meta
+      name="description"
+      content="Search desktop apps, add them to a receipt-style loadout, choose Windows, macOS, or Linux, and download one clean installation script."
+    />
+    <meta property="og:title" content="Loadout – pick apps, get one install script" />
+    <meta
+      property="og:description"
+      content="Search desktop apps, add them to a receipt-style loadout, choose Windows, macOS, or Linux, and download one clean installation script."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="font-family:system-ui,sans-serif;max-width:540px;margin:48px auto;padding:24px;background:#fffaf0;color:#1d1a16;border:2px solid #1d1a16;border-radius:10px;">
+        JavaScript is required to run Loadout.
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      (function () {
+        setTimeout(function () {
+          var root = document.getElementById('root');
+          if (!root || root.childNodes.length > 0) return;
+          document.body.style.background = '#f6efe2';
+          document.body.style.color = '#1d1a16';
+          document.body.style.fontFamily = 'system-ui, -apple-system, sans-serif';
+          root.innerHTML =
+            '<div style="max-width:580px;margin:56px auto;padding:28px;background:#fffaf0;border:2px solid #1d1a16;border-radius:12px;box-shadow:4px 4px 0 #1d1a16;">' +
+              '<h1 style="margin:0 0 10px;font-size:24px;">Loadout cannot open directly via file:// or unbuilt HTML</h1>' +
+              '<p style="margin:0 0 14px;color:#6b6358;line-height:1.5;">' +
+                'Because Loadout is a TypeScript + React + Express application, opening <code>index.html</code> directly from your file explorer leaves the browser unable to compile <code>src/main.tsx</code>.' +
+              '</p>' +
+              '<p style="margin:0 0 8px;font-weight:700;">Run these commands inside the exported folder:</p>' +
+              '<pre style="margin:0 0 14px;padding:12px 14px;background:#1d1a16;color:#f6efe2;border-radius:8px;overflow:auto;font-size:13px;line-height:1.6;">npm install\nnpm run dev</pre>' +
+              '<p style="margin:0;color:#6b6358;font-size:14px;">Then open <strong>http://localhost:3000</strong> in your browser.</p>' +
+            '</div>';
+        }, 900);
+      })();
+    </script>
+  </body>
+</html>
