@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowUpRight, Check, Command, Copy, Download, Plus, RotateCcw, Search, Share2 } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import type {
   AppCategory,
   ApplicationRecord,
@@ -1292,6 +1293,9 @@ export default function App() {
           window.history.replaceState({}, '', `/c/${slug}`);
         }}
       />
+
+      {/* Vercel Web Analytics */}
+      <Analytics />
     </div>
   );
 }
